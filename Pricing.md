@@ -2,14 +2,30 @@
 
 > 使用单个集群运行大型作业时，单个工作区每月的费用很容易高达上万美元，如果不小心，还可能更高。
 
+$1 USD per Databricks consumption unit (DBU).
+
+
+# Workspace Tiers
+- Standard: legacy tier has been discontinued for new customers
+  -  It was only provided on Azure
+- Enterprise: tier is only available in AWS
+  
 
 # Value proposition
 > 胜过自己动手搭建Apache Spark运行环境
 
-Choose `Product edition` for DLT
+
+# [DLT](https://www.databricks.com/product/pricing/delta-live)
+
+[DLT classic] Choose `Product edition`
 - Core: streaming or batch pipelines in SQL and Python
 - Pro: Core + handle CDC from any data source
 - Advanced: Pro + quality expectations and monitoring
+
+
+DLT serverless
+- Photon Engine included (No separate SKU)
+
 
 # Cloud variant
 
