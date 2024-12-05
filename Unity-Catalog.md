@@ -3,12 +3,17 @@
   - Maturiy: Sandbox
 - [feature enable](https://docs.databricks.com/en/data-governance/unity-catalog/enable-workspaces.html)
 
-# Catalog
+Unity Catalog provides a 3-level namespace for organizing data: 
+1. [catalogs](./Catalogs)
+2. [schemas](./Schemas)
+3. tables / views.
 
-## [Type](https://docs.databricks.com/en/catalogs/index.html#catalog-types)
+# Metastores
+A metastore is the top-level container for catalog in Unity Catalog. Within a metastore, 
 
-- **Workspace catalog**: default catalog in all new workspaces.
-  - Auto provision requires Unity Catalog enabled before workspace provision
-  - Access: All users in your workspace have access to it
-  - Recommended place for users to manage data objects
-  - ?aws is an exception
+By default, the **Metastore Admin** is undefined (shown as **System user**)
+
+- It is not related to any workspace principal/identity
+- It is not managed in workspace console. It is managed in **Account Console** > **Catalog**
+  - [Azure](https://accounts.azuredatabricks.net/data)
+
