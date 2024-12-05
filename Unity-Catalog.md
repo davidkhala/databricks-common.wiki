@@ -6,7 +6,7 @@
 Unity Catalog provides a 3-level namespace for organizing data: 
 1. [catalogs](./Catalogs)
 2. [schemas](./Schemas)
-3. tables / views.
+3. [tables / views](./Tables)
 
 # Metastores
 A metastore is the top-level container for catalog in Unity Catalog. Within a metastore, 
