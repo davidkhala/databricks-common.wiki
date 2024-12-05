@@ -1,8 +1,8 @@
-# Partner
+
 [solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
 
 [certification](https://www.databricks.com/learn/training/certification)
-## Partner Connect
+# Partner Connect
 Ingest data
 - Fivetran
 - Rivery
