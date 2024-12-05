@@ -13,3 +13,6 @@
 
 ## Online table
 Online tables provide lower latency and higher QPS access to data from Delta tables
+
+# Next Layer
+[Table columns](https://github.com/davidkhala/databricks-common/wiki/columns)
