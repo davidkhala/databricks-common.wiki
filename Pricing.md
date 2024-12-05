@@ -5,10 +5,12 @@
 $1 USD per Databricks consumption unit (DBU).
 
 
-# Workspace Tiers
-- Standard: legacy tier has been discontinued for new customers
+# Select plan
+- Standard: legacy. It has been discontinued for new customers
   -  It was only provided on Azure
-- Enterprise: tier is only available in AWS
+- Premium
+  - the only choice on Azure and GCP
+- Enterprise: only available in AWS
   
 
 # Value proposition
