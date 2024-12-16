@@ -21,6 +21,6 @@ Pre-requisite
 - **License**: `**Power BI Premium** is required for publishing data to your Power BI workspace.`
 - You need to have existing PowerBI workspace to be listed by Databricks
   - Databricks cannot create new PowerBI workspace inline.
-- Enable `XMLA read/write` in Microsoft Fabric Admin portal
+- Enable XMLA read/write in Microsoft Fabric Admin portal
   - [Admin Portal](https://app.powerbi.com/admin-portal/ppuTenantSettings?experience=power-bi) > left bar `Premium Per User` > Section `Dataset workload settings` > **XMLA Endpoint** -> `Read Write`
   - global keyword search cannot find `XMLA` keywords
