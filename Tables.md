@@ -16,6 +16,3 @@ Next Layer: [Table columns](https://github.com/davidkhala/databricks-common/wiki
 ## Online table
 Online tables provide lower latency and higher QPS access to data from Delta tables
 
-## Use with BI tools
-- `Publish to Power BI workspace`
-  - `To Enable, choose a Unity Catalog catalog`. Thus it is grey in Shared Catalog
