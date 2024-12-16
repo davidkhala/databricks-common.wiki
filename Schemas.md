@@ -22,7 +22,6 @@ Pre-requisite
 - You need to have existing PowerBI workspace to be listed by Databricks
   - Databricks cannot create new PowerBI workspace inline.
 - AuthR
-  - Enable `XMLA read/write` in the capacity settings on the Power BI Premium capacity
-```
-Publish to Power BI failed with the following error: Error code: -1052311469, type: 1.We couldn't deploy this dataset. Please contact a capacity administrator to make sure XMLA read/write support is enabled in the capacity settings on the Power BI Premium capacity, and then try again. For additional information, see 'XMLA read/write support' in the product documentation.Technical Details:RootActivityId: 60d27210-7c4d-41ea-baf4-abe33d7950aaDate (UTC): 12/16/2024 3:18:30 AM
-```
+  - Enable `XMLA read/write` Microsoft Fabric Admin portal
+  - [Admin Portal](https://app.powerbi.com/admin-portal/ppuTenantSettings?experience=power-bi) > left bar `Premium Per User` > Section `Dataset workload settings` > **XMLA Endpoint** -> `Read Write`
+  - global keyword search cannot find `XMLA` keywords
