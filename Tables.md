@@ -2,6 +2,8 @@
 - You have to deep clone for that purpose
 - Renaming table in same schema is allowed
 
+Next Layer: [Table columns](https://github.com/davidkhala/databricks-common/wiki/columns)
+
 # Delta table
 [Table types](https://docs.databricks.com/en/tables/index.html#differences-between-delta-tables-streaming-tables-and-materialized-views)
 
@@ -14,5 +16,6 @@
 ## Online table
 Online tables provide lower latency and higher QPS access to data from Delta tables
 
-# Next Layer
-[Table columns](https://github.com/davidkhala/databricks-common/wiki/columns)
+## Use with BI tools
+- `Publish to Power BI workspace`
+  - `To Enable, choose a Unity Catalog catalog`. Thus it is grey in Shared Catalog
