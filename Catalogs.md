@@ -1,8 +1,12 @@
 # Catalog
 The primary unit of data organization
-- [system catalog](https://github.com/davidkhala/databricks-common/wiki/%60system%60-catalog)
-- `Shared` catalog
-  - sample tables in schema `samples`
+## System catalog
+Give the notebook id (presented as `object_id` or `resource_id` in a value format of `3674839001807684`), there is no table/view to query the notebook path
+- Solution: You can get it by Databricks SDK
+  - [example](https://github.com/davidkhala/databricks-common/blob/main/workspace/path.py)
+
+## `Shared` catalog
+  - sample schemas in catalog `samples`
   - It is available only when SQL warehouse is started
 ## [Type](https://docs.databricks.com/en/catalogs/index.html#catalog-types)
 
