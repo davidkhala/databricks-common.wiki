@@ -13,7 +13,7 @@ Transform data
 - Prophecy
 
 Visualize data
-- PowerBI
+- [PowerBI](https://github.com/davidkhala/databricks-common/blob/main/docs/partner/powerbi.md)
 - Tableau
 - ThoughtSpot
 - Sigma Computing
