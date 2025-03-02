@@ -1,5 +1,6 @@
 
 # Community Cloud
+[Login](https://community.cloud.databricks.com/login.html)
 
 Community Edition is a limited, single node version of Databricks
 
