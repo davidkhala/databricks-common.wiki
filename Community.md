@@ -10,3 +10,4 @@ Community Edition is a limited, single node version of Databricks
   - `Cluster Start feature is currently disabled.`
   - You have to clone the terminated cluster(but **databases in catelog will be cloned along**). Then cleanup the terminated
 - No **Git integration** in Linked accounts
+- No **personal access token** feature
