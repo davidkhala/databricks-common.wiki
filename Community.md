@@ -11,3 +11,4 @@ Community Edition is a limited, single node version of Databricks
   - You have to clone the terminated cluster(but **databases in catelog will be cloned along**). Then cleanup the terminated
 - No **Git integration** in Linked accounts
 - No **personal access token** feature
+  - > [Community Edition doesn't support databricks-connect functionality](https://stackoverflow.com/questions/58951081/how-can-i-connect-databricks-community-edition-cluster-from-pycharm)
