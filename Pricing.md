@@ -29,6 +29,12 @@ DLT serverless
 - Photon Engine included (No separate SKU)
 
 
+# Deprecated
+- Data Engineer Light的DBU价格为0.07美元
+- Data Engineer 的DBU价格为0.15美元
+- Data Analytics 的DBU价格为0.40美元
+
+
 # Cloud variant
 
 select cloud provider to deploy
