@@ -1,3 +1,5 @@
+> 结果表明，在Databricks中，Parquet（默认格式）的数据处理速度比ORC快
+
 # Optimize
 - Prewarm clusters
   - by using [Databricks Pool](./Pool)
