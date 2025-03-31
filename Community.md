@@ -12,3 +12,5 @@ Community Edition is a limited, single node version of Databricks
 - No **Git integration** in Linked accounts
 - No **personal access token** feature
   - > [Community Edition doesn't support databricks-connect functionality](https://stackoverflow.com/questions/58951081/how-can-i-connect-databricks-community-edition-cluster-from-pycharm)
+- with only 1 driver node with 6GB memory
+- up to 3 concurrent session
