@@ -1,3 +1,4 @@
+> 实际的数据处理工作（包括数据导入）是在笔记本中进行的。笔记本是与Databricks 交流的主要方式
 用户可以在Notebook中编写命令，编辑命令，并执行命令，获得输出的结果，并可以对结果进行可视化处理，
 - 类似[Jupiter Notebook](https://github.com/davidkhala/data/blob/main/notebook/jupyter.md)
 - 默认语言为Python，并支持Scala，R，[Spark SQL](#sql-in-notebook)
