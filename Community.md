@@ -2,7 +2,7 @@
 # Databricks Academy
 [login](https://www.databricks.com/learn/training/login)
 - as [customer](https://customer-academy.databricks.com/learn)
-
+- as [partner](https://partner-academy.databricks.com/learn)
 # [Community Cloud](https://community.cloud.databricks.com/)
 
 Community Edition is a limited, single node version of Databricks
