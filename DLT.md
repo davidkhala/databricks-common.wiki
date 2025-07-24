@@ -1,11 +1,14 @@
 [Wiki in davidkhala/Delta](https://github.com/davidkhala/delta/wiki/DLT)
 
+# Declarative pipelines
+- formerly known as Delta Live Table (DLT)
+
 [Compared to jobs](https://medium.com/@ehzyabah/databricks-jobs-vs-delta-live-tables-dlt-18649e3bc327), it add values in 
 - Data Quality: Built-in data quality features added
 - Lineage Tracking: Automatically tracks data lineage
 - Simplify pipeline management
 
-# About built-in sample
+## built-in sample
 
 - It uses legacy settings including
     - In **Destination** section. `Storage options` = `Hive Metastore`
