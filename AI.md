@@ -1,5 +1,6 @@
 # Gen AI
-<img width="1012" height="569" alt="image" src="https://github.com/user-attachments/assets/ca715c07-c2cf-44db-9df8-34505dc9ea4d" />
+<img width="1009" height="568" alt="image" src="https://github.com/user-attachments/assets/93bb550d-90b6-4db1-acac-66e3556294f5" />
+
 
 
 
