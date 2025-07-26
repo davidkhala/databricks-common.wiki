@@ -5,3 +5,12 @@ Welcome to the databricks-common wiki!
 
 
 > 需要指出的是，在Databricks融资的过程中，Microsoft购买了其少量股份。
+
+Compliance to
+- SOC 2 Type II
+- ISO 27001 & 27017 & 27018
+- FedRAMP High
+- HITRUST
+- HIPAA
+- PCI 
+
