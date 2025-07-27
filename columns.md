@@ -13,3 +13,7 @@
   - `_metadata.file_block_length`
   - `_metadata.file_modification_time`
   - `_metadata.row_index`
+
+Rescued Data Column `_rescued_data`: rescue malformed rows on ingestion
+- provided by spark `read_files()`, spark `spark.read` or Auto Loader
+- when raw data does not match the schema
