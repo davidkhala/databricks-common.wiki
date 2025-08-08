@@ -11,8 +11,12 @@
 - Biased towards instruction-following dataset
 - [open source](https://github.com/databrickslabs/dolly)
 
-## Genie
-### Genie Space
+
+## Genie Space
+requires
+- a SQL warehouse with `CAN USE` permission
+- `SELECT` privilieges on Unity Catalog data objects.
+
 
 Genie knowledge store: the knowledge base
 - Edit metadata locally
