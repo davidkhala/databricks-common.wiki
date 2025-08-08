@@ -10,3 +10,13 @@
 - based on the [EleutherAI](https://www.eleuther.ai/) [pythia](https://arxiv.org/abs/2304.01373)
 - Biased towards instruction-following dataset
 - [open source](https://github.com/databrickslabs/dolly)
+
+## Genie
+### Genie Space
+
+Genie knowledge store: the knowledge base
+- Edit metadata locally
+  - includes table and column metadata descriptions, column-level synonyms, sampled values, and value dictionaries.
+  - usecase: to include company-specific information relevant to how the Genie space is used.
+- Provide data models: define JOIN relationships between tables. 
+
