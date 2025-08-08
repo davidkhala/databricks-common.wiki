@@ -12,7 +12,14 @@
 - [open source](https://github.com/databrickslabs/dolly)
 
 
-## Genie Space
+## AI/BI Genie Space
+- aka. Genie, Genie Space, space
+
+Trusted assets
+- **verified answers to questions**: Example SQL Queries with parameters and SQL Functions that you add to a space's context (**Configure** > **Context** > **SQL Queries**) are treated as trusted assets.
+- When a user submits a question that invokes a trusted asset, it's indicated in the response as a badge <img width="70" height="29" alt="image" src="https://github.com/user-attachments/assets/fa2dd2e7-08eb-4518-8409-824691f2eed8" />
+
+
 requires
 - a SQL warehouse with `CAN USE` permission
 - `SELECT` privilieges on Unity Catalog data objects.
