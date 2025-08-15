@@ -31,8 +31,10 @@ Supported
   - a long-term co-exist hybrid model
 
 
-
+## Supported 
 - [External Hive metastore](https://docs.databricks.com/aws/en/query-federation/hms-federation-external)
 - [AWS Glue metastore](https://docs.databricks.com/aws/en/query-federation/hms-federation-glue)
+  - Please note that corresponding page in Azure does not exist
+  - Fall back to External Hive metastore case.
 - [Salesforce Data Cloud](https://docs.databricks.com/aws/en/query-federation/salesforce-data-cloud-file-sharing)
 - [Snowflake](https://docs.databricks.com/aws/en/query-federation/snowflake#catalog-federation)
