@@ -6,6 +6,9 @@
 # Value
 <img width="1112" height="632" alt="image" src="https://github.com/user-attachments/assets/c4aaf2fa-1572-48cb-b8c0-5ae06a46811c" />
 
+20x service cost than $DBU
+<img width="1112" height="632" alt="image" src="https://github.com/user-attachments/assets/41338319-c737-4f0a-83ac-41e71817c8ed" />
+
 
 # Partner Connect
 Ingest data
