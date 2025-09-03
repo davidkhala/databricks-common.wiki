@@ -18,6 +18,7 @@
 - built from scratch
 - [open source](https://github.com/databricks/dbrx)
 - MOE arch, excels in code, math, and RAG
+- [released](https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm) in March 27, 2024
 
 ## AI/BI Genie Space
 - aka. Genie, Genie Space, space
