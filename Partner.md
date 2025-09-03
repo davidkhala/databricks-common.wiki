@@ -25,3 +25,6 @@ Visualize data
 - Tableau
 - ThoughtSpot
 - Sigma Computing
+
+
+<img width="858" height="484" alt="image" src="https://github.com/user-attachments/assets/12aa643f-ea95-4005-a09b-e04c5162fbbf" />
