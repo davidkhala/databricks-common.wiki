@@ -2,6 +2,11 @@
 [solution center](https://www.databricks.com/company/partners/consulting-and-si/partner-solutions?itm_data=demo_center)
 
 [certification](https://www.databricks.com/learn/training/certification)
+
+# Value
+<img width="1112" height="632" alt="image" src="https://github.com/user-attachments/assets/c4aaf2fa-1572-48cb-b8c0-5ae06a46811c" />
+
+
 # Partner Connect
 Ingest data
 - Fivetran
