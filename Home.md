@@ -1,6 +1,5 @@
 Welcome to the databricks-common wiki!
 
-> Data Intelligence is enabling Generative BI into AI/BI
 <img width="1010" height="570" alt="image" src="https://github.com/user-attachments/assets/002b9d39-d543-410b-8256-10f9554e0f96" />
 
 
