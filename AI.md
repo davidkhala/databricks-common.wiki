@@ -1,10 +1,11 @@
-# Gen AI
+
 <img width="1009" height="568" alt="image" src="https://github.com/user-attachments/assets/93bb550d-90b6-4db1-acac-66e3556294f5" />
 
+> Data Intelligence is enabling Generative BI into AI/BI
 
 
 
-## Dolly
+## LLM: Dolly
 - model created by Databricks
 - small: a 12B parameter model
 - based on the [EleutherAI](https://www.eleuther.ai/) [pythia](https://arxiv.org/abs/2304.01373)
@@ -13,7 +14,7 @@
   - [huggingface](https://huggingface.co/collections/databricks/dbrx-6601c0852a0cdd3c59f71962)
 
 
-## DBRX
+## LLM: DBRX
 - general-purpose LLM, 132B
 - built from scratch
 - [open source](https://github.com/databricks/dbrx)
