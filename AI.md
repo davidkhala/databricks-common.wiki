@@ -10,6 +10,7 @@
 - based on the [EleutherAI](https://www.eleuther.ai/) [pythia](https://arxiv.org/abs/2304.01373)
 - Biased towards instruction-following dataset
 - [open source](https://github.com/databrickslabs/dolly)
+  - [huggingface](https://huggingface.co/collections/databricks/dbrx-6601c0852a0cdd3c59f71962)
 
 
 ## DBRX
