@@ -29,7 +29,8 @@ Text2SQL tool
 - aka. Genie, Genie Space, space
 - can visualize data
 
-## (Databricks) Assistant
+## (Databricks) Assistant <img width="23" height="23" src="https://github.com/user-attachments/assets/64eb3e5a-821c-43c1-a86e-a352d332036b" />
+
 as code copilot
 - entrance: Notebook/SQL Editor页面右上角助手图标
 - support python, SQL and markdown
