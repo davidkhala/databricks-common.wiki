@@ -22,8 +22,8 @@
 - [released](https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm) in March 27, 2024
 <img width="858" height="484" alt="image" src="https://github.com/user-attachments/assets/c2327894-b3ed-4910-bb05-0ead24ff50bd" />
 
-# DatabricksIQ
-
+# Data Intelligence Platform
+- aka. DatabricksIQ
 ## AI/BI Genie Space
 Text2SQL tool
 - aka. Genie, Genie Space, space
