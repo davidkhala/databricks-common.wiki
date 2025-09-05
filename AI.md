@@ -22,6 +22,8 @@
 - [released](https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm) in March 27, 2024
 <img width="858" height="484" alt="image" src="https://github.com/user-attachments/assets/c2327894-b3ed-4910-bb05-0ead24ff50bd" />
 
+# DatabricksIQ
+
 ## AI/BI Genie Space
 Text2SQL tool
 - aka. Genie, Genie Space, space
@@ -31,3 +33,10 @@ Text2SQL tool
 as code copilot
 - entrance: Notebook/SQL Editor页面右上角助手图标
 - support python, SQL and markdown
+- case: Azure databricks based on Azure OpenAI
+- case: AWS databricks requires user to configure
+
+## AI functions
+`ai_query()` in sql
+
+
