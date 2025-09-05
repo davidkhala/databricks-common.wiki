@@ -23,5 +23,11 @@
 <img width="858" height="484" alt="image" src="https://github.com/user-attachments/assets/c2327894-b3ed-4910-bb05-0ead24ff50bd" />
 
 ## AI/BI Genie Space
+Text2SQL tool
 - aka. Genie, Genie Space, space
+- can visualize data
 
+## (Databricks) Assistant
+as code copilot
+- entrance: Notebook/SQL Editor页面右上角助手图标
+- support python, SQL and markdown
