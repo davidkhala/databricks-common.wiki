@@ -18,3 +18,6 @@ Community Edition is a limited, single node version of Databricks
   - > [Community Edition doesn't support databricks-connect functionality](https://stackoverflow.com/questions/58951081/how-can-i-connect-databricks-community-edition-cluster-from-pycharm)
 - with only 1 driver node with 6GB memory
 - up to 3 concurrent session
+
+# marketplace
+> Customers are listing datasets that they are publishing in a private exchange format in external marketplace
