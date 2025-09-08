@@ -25,7 +25,7 @@
 
 # Security Framework (DASF)
 <img src="https://github.com/user-attachments/assets/cbeb87c9-5ffb-4281-a357-38d1f8d824a6" />
-[white paper](https://www.databricks.com/sites/default/files/2025-02/databricks-ebook-dasf-2.pdf)
+[white paper (v2.0)](https://www.databricks.com/sites/default/files/2025-02/databricks-ebook-dasf-2.pdf)
 
 # Data Intelligence Platform
 - aka. DatabricksIQ
