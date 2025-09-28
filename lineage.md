@@ -1,7 +1,11 @@
 
+# ERD
+- as table relationship
+- [aws doc](https://docs.databricks.com/aws/en/catalog-explorer/entity-relationship-diagram)
 
+# Lineage
 
-# [Limit](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-lineage#limitations)
+## [Limit](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-lineage#limitations)
 - Lineage is computed on a one-year rolling window
 - Lineage is not captured when:
   - table/view, schema or catalog is renamed
