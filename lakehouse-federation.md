@@ -1,4 +1,4 @@
-## Lakehouse federation
+
 - [definition in Azure](https://learn.microsoft.com/en-us/azure/databricks/query-federation/)
 - enable users and systems to run queries against multiple data sources without needing to migrate all data to a unified system.
 
@@ -21,7 +21,7 @@ Supported
 - [Databricks](https://docs.databricks.com/aws/en/query-federation/databricks)
 
 
-# catalog federation
+## catalog federation
 - Queries directly access the foreign table in object storage.
 - Catalog federation is available for platforms that support direct access to their catalog and support open table formats
 - The query is only run on Databricks compute
@@ -31,7 +31,7 @@ Supported
   - a long-term co-exist hybrid model
 
 
-## Supported 
+### Supported 
 - [External Hive metastore](https://docs.databricks.com/aws/en/query-federation/hms-federation-external)
 - [AWS Glue metastore](https://docs.databricks.com/aws/en/query-federation/hms-federation-glue)
   - Please note that corresponding page in Azure does not exist
