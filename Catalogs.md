@@ -1,3 +1,4 @@
+[next level: schema](https://github.com/davidkhala/databricks-common/wiki/Schemas)
 # Catalog
 The primary unit of data organization
 ## System catalog
