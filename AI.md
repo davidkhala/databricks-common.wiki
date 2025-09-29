@@ -46,4 +46,9 @@ as code copilot
 ## AI functions
 `ai_query()` in sql
 
+## Mosaic API Gateway
+for AI compliance or reliability
+- enforcing access controls, monitoring, and policies on every request
+- > organizations can scale model confidently across the business
+
 
