@@ -31,9 +31,14 @@
 # Data Intelligence Platform
 - aka. DatabricksIQ
 ## AI/BI Genie Space
-Text2SQL tool
+a conversational interface
+- Text2SQL tool
+- can learn from human feedback
 - aka. Genie, Genie Space, space
 - can visualize data
+
+## AI/BI dashboards
+
 
 ## (Databricks) Assistant <img width="23" height="23" src="https://github.com/user-attachments/assets/64eb3e5a-821c-43c1-a86e-a352d332036b" />
 
