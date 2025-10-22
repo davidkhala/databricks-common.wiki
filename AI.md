@@ -38,7 +38,8 @@ a conversational interface
 - can visualize data
 
 ## AI/BI dashboards
-
+- aka. Lakeview dashboards
+- They do not require semantic models, data extracts, or additional management services. 
 
 ## (Databricks) Assistant <img width="23" height="23" src="https://github.com/user-attachments/assets/64eb3e5a-821c-43c1-a86e-a352d332036b" />
 
