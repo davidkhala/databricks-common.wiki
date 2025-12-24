@@ -7,6 +7,10 @@
 
 Community Edition is a limited, single node version of Databricks
 
+> We are deprecating Community Edition at the end of 2025.
+- alt. by Free Edition
+
+
 ## Limit
 - No **Workflows**
 - cluster will be automatically terminated after 60 minutes of inactivity.
@@ -18,6 +22,15 @@ Community Edition is a limited, single node version of Databricks
   - > [Community Edition doesn't support databricks-connect functionality](https://stackoverflow.com/questions/58951081/how-can-i-connect-databricks-community-edition-cluster-from-pycharm)
 - with only 1 driver node with 6GB memory
 - up to 3 concurrent session
+
+# Free Edition
+Free Edition offers additional features that were not available in Community Edition.
+- Build AI agents or train classical ML models
+- Visualize data
+- Learn Python and SQL through notebooks
+- Design and build an ETL workflow
+- Collaborate with your peers
+
 
 # marketplace
 > Customers are listing datasets that they are publishing in a private exchange format in external marketplace
