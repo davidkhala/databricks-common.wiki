@@ -32,6 +32,9 @@ Free Edition offers additional features that were not available in Community Edi
 - Design and build an ETL workflow
 - Collaborate with your peers
 
+## limit
+- up to 1 SQL warehouses
+  - > You have reached the maximum number of SQL warehouses. Delete an existing warehouse to create a new one.
 
 # marketplace
 > Customers are listing datasets that they are publishing in a private exchange format in external marketplace
