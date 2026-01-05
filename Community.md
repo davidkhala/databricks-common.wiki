@@ -40,6 +40,7 @@ Free Edition offers additional features that were not available in Community Edi
 - up to 1 SQL warehouses
   - > You have reached the maximum number of SQL warehouses. Delete an existing warehouse to create a new one.
 - You cannot deploy app under **Compute** / [Apps]
+  - since it is servermore
   - `**Compute error** \n Failed to create app service principal due to unexpected error.`
 
 # marketplace
