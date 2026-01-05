@@ -25,12 +25,16 @@ Community Edition is a limited, single node version of Databricks
 
 # Free Edition
 [my workspace](dbc-da1869fe-3bb7.cloud.databricks.com)
+
+[Sign Up page](https://login.databricks.com/signup?provider=DB_FREE_TIER)
+
 Free Edition offers additional features that were not available in Community Edition.
 - Build AI agents or train classical ML models
 - Visualize data
 - Learn Python and SQL through notebooks
 - Design and build an ETL workflow
 - Collaborate with your peers
+
 
 ## limit
 - up to 1 SQL warehouses
