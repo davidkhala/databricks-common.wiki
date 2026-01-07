@@ -24,7 +24,9 @@ Community Edition is a limited, single node version of Databricks
 - up to 3 concurrent session
 
 # Free Edition
-[my workspace](https://dbc-da1869fe-3bb7.cloud.databricks.com)
+[workspace:gmail](https://dbc-da1869fe-3bb7.cloud.databricks.com)
+
+[workspace:hotmail](https://dbc-b9e7e6ee-7e63.cloud.databricks.com/)
 
 [Sign Up page](https://login.databricks.com/signup?provider=DB_FREE_TIER)
 
