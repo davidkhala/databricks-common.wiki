@@ -30,13 +30,6 @@ Community Edition is a limited, single node version of Databricks
 
 [Sign Up page](https://login.databricks.com/signup?provider=DB_FREE_TIER)
 
-## limit
-- No Preview: you cannot opt-in any beta features, neither workspace-level nor account-level
-- up to 1 SQL warehouses
-  - > You have reached the maximum number of SQL warehouses. Delete an existing warehouse to create a new one.
-- You cannot deploy app under **Compute** / [Apps]
-  - since it is servermore
-  - `**Compute error** \n Failed to create app service principal due to unexpected error.`
 
 # marketplace
 > Customers are listing datasets that they are publishing in a private exchange format in external marketplace
