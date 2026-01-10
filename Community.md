@@ -1,4 +1,4 @@
-
+[source](https://github.com/davidkhala/databricks-common/tree/main/docs/community)
 # Databricks Academy
 [login](https://www.databricks.com/learn/training/login)
 - as [customer](https://customer-academy.databricks.com/learn)
@@ -31,5 +31,3 @@ Community Edition is a limited, single node version of Databricks
 [Sign Up page](https://login.databricks.com/signup?provider=DB_FREE_TIER)
 
 
-# marketplace
-> Customers are listing datasets that they are publishing in a private exchange format in external marketplace
