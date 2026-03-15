@@ -30,4 +30,5 @@ Community Edition is a limited, single node version of Databricks
 
 [Sign Up page](https://login.databricks.com/signup?provider=DB_FREE_TIER)
 
-
+Idle: you need to login workspace occasionally. otherwise
+- AI playground access error : `{'error_code': 'BAD_REQUEST', 'message': 'BAD_REQUEST: Cannot create or query foundation model endpoints, please try again later.'}`
