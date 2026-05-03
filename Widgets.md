@@ -1,3 +1,6 @@
+> 在小型解决方案中，widget功能的效果非常好，但它使用起来有点烦琐，也不适合用来实现复杂的工作流，因为很难追踪其中发生的情况 ---- 《Beginning Apache Spark Using Azure Databricks》
+
+
 # [Databricks Widgets](https://docs.databricks.com/en/notebooks/widgets.html)
 Widgets allow you to **add parameters** 
 - to your reusable notebooks and dashboards
