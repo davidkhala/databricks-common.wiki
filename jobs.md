@@ -6,7 +6,9 @@
 - A Databricks job allows you to configure tasks to run in a specified compute environment on a specified schedule. 
 
 # Schedule
-> 在幕后，Databricks调度不过是一个用户界面，它基于出色而古老的Cron
+> 在幕后，Databricks调度不过是一个用户界面，它基于出色而古老的Cron ---- 《Beginning Apache Spark Using Azure Databricks》
+
+
 
 
 # [Task](https://docs.databricks.com/en/jobs/index.html#what-is-a-task)
