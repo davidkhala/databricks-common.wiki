@@ -1,4 +1,4 @@
-
+> The future of BI is AI ---- Databricks
 <img src="https://github.com/user-attachments/assets/93bb550d-90b6-4db1-acac-66e3556294f5" />
 
 > Data Intelligence is enabling Generative BI into AI/BI
